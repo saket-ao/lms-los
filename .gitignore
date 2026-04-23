@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project Blueprint (Local Only)
+gemini.md
+
+# Environment & Private Configs
+env/
+venv/
+.env
+*.env
+common_site_config.json
+sites/**/site_config.json
+
+# Frappe/ERPNext Specific
+logs/
+sites/assets/
+sites/**/public/files/
+sites/**/private/files/
+sites/**/locks/
+sites/**/logs/
+sites/**/.test_log
+config/pids/
+*.log
+
+# Apps (Frappe and ERPNext are usually separate repositories)
+# apps/frappe/
+# apps/erpnext/
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
